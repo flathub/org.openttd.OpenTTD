@@ -54,6 +54,22 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="16.0" date="2026-12-19">
+      <url type="details">https://www.openttd.org/news/2026/12/19/openttd-16-0.html</url>
+      <description>
+        <p>Trains with a rear cab can drive backwards at full speed. Double-ended NewGRF ships can sail backwards without turning at the dock.</p>
+        <ul>
+          <li>Build depots under tall bridges.</li>
+          <li>Run up to 10,000 vehicles of each type.</li>
+          <li>In Screensaver Mode, the camera switches between randomly chosen vehicles.</li>
+          <li>New maps can have rocks in deserts and seas. Lower the land to uncover buried rocks.</li>
+          <li>Organise NewGRF favourites into collections you can reuse across games.</li>
+          <li>Follow cargo between industries and revisit previous views in the redesigned cargo chain window.</li>
+          <li>Type to filter dropdown lists.</li>
+          <li>Let other players join your company without an invitation.</li>
+        </ul>
+      </description>
+    </release>
     <release version="15.3" date="2026-04-09">
       <description/>
     </release>
