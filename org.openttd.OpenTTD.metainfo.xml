@@ -4,7 +4,7 @@
   <id>org.openttd.OpenTTD</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0-only</project_license>
-  <name>OpenTTD</name>
+  <name translate="no">OpenTTD</name>
   <summary>Open source simulation game based upon Transport Tycoon Deluxe</summary>
   <summary xml:lang="de">Quelloffenes Simulationsspiel auf Basis von Transport Tycoon Deluxe</summary>
   <description>
